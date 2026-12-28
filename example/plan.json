@@ -1,0 +1,271 @@
+{
+  "summary": {
+    "sessions": 16,
+    "needed_minutes": 936,
+    "scheduled_minutes": 936,
+    "finish_date": "2027-01-16",
+    "target_date": "2027-01-24",
+    "meets_target": true,
+    "minutes_past_target": 0
+  },
+  "sessions": [
+    {
+      "start": "2027-01-04T20:10:00-05:00",
+      "end": "2027-01-04T21:10:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m1-v",
+          "title": "Module 1 videos",
+          "minutes": 60,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-05T19:00:00-05:00",
+      "end": "2027-01-05T20:00:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m1-v",
+          "title": "Module 1 videos",
+          "minutes": 60,
+          "completes": true
+        }
+      ]
+    },
+    {
+      "start": "2027-01-05T20:10:00-05:00",
+      "end": "2027-01-05T21:10:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m1-r",
+          "title": "Module 1 readings",
+          "minutes": 48,
+          "completes": true
+        },
+        {
+          "id": "m1-p",
+          "title": "Module 1 practice",
+          "minutes": 12,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-06T20:10:00-05:00",
+      "end": "2027-01-06T21:04:00-05:00",
+      "minutes": 54,
+      "items": [
+        {
+          "id": "m1-p",
+          "title": "Module 1 practice",
+          "minutes": 18,
+          "completes": true
+        },
+        {
+          "id": "m1-q",
+          "title": "Module 1 graded quiz",
+          "minutes": 36,
+          "completes": true
+        }
+      ]
+    },
+    {
+      "start": "2027-01-07T19:00:00-05:00",
+      "end": "2027-01-07T20:00:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m2-v",
+          "title": "Module 2 videos",
+          "minutes": 60,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-07T20:10:00-05:00",
+      "end": "2027-01-07T21:10:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m2-v",
+          "title": "Module 2 videos",
+          "minutes": 60,
+          "completes": true
+        }
+      ]
+    },
+    {
+      "start": "2027-01-11T20:10:00-05:00",
+      "end": "2027-01-11T21:10:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m2-r",
+          "title": "Module 2 readings",
+          "minutes": 48,
+          "completes": true
+        },
+        {
+          "id": "m2-p",
+          "title": "Module 2 practice",
+          "minutes": 12,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-12T19:00:00-05:00",
+      "end": "2027-01-12T19:54:00-05:00",
+      "minutes": 54,
+      "items": [
+        {
+          "id": "m2-p",
+          "title": "Module 2 practice",
+          "minutes": 18,
+          "completes": true
+        },
+        {
+          "id": "m2-q",
+          "title": "Module 2 graded quiz",
+          "minutes": 36,
+          "completes": true
+        }
+      ]
+    },
+    {
+      "start": "2027-01-12T20:05:00-05:00",
+      "end": "2027-01-12T21:05:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m3-v",
+          "title": "Module 3 videos",
+          "minutes": 60,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-13T20:10:00-05:00",
+      "end": "2027-01-13T21:10:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m3-v",
+          "title": "Module 3 videos",
+          "minutes": 60,
+          "completes": true
+        }
+      ]
+    },
+    {
+      "start": "2027-01-14T19:00:00-05:00",
+      "end": "2027-01-14T20:00:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m3-r",
+          "title": "Module 3 readings",
+          "minutes": 48,
+          "completes": true
+        },
+        {
+          "id": "m3-p",
+          "title": "Module 3 practice",
+          "minutes": 12,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-14T20:10:00-05:00",
+      "end": "2027-01-14T21:04:00-05:00",
+      "minutes": 54,
+      "items": [
+        {
+          "id": "m3-p",
+          "title": "Module 3 practice",
+          "minutes": 18,
+          "completes": true
+        },
+        {
+          "id": "m3-q",
+          "title": "Module 3 graded quiz",
+          "minutes": 36,
+          "completes": true
+        }
+      ]
+    },
+    {
+      "start": "2027-01-15T19:00:00-05:00",
+      "end": "2027-01-15T20:00:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m4-v",
+          "title": "Module 4 videos",
+          "minutes": 60,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-15T20:10:00-05:00",
+      "end": "2027-01-15T21:10:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m4-v",
+          "title": "Module 4 videos",
+          "minutes": 60,
+          "completes": true
+        }
+      ]
+    },
+    {
+      "start": "2027-01-16T10:00:00-05:00",
+      "end": "2027-01-16T11:00:00-05:00",
+      "minutes": 60,
+      "items": [
+        {
+          "id": "m4-r",
+          "title": "Module 4 readings",
+          "minutes": 48,
+          "completes": true
+        },
+        {
+          "id": "m4-p",
+          "title": "Module 4 practice",
+          "minutes": 12,
+          "completes": false
+        }
+      ]
+    },
+    {
+      "start": "2027-01-16T11:10:00-05:00",
+      "end": "2027-01-16T12:04:00-05:00",
+      "minutes": 54,
+      "items": [
+        {
+          "id": "m4-p",
+          "title": "Module 4 practice",
+          "minutes": 18,
+          "completes": true
+        },
+        {
+          "id": "m4-q",
+          "title": "Module 4 graded quiz",
+          "minutes": 36,
+          "completes": true
+        }
+      ]
+    }
+  ],
+  "unplaced": [],
+  "late": []
+}

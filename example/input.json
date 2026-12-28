@@ -1,0 +1,172 @@
+{
+ "course": "Sample course",
+ "timezone": "America/New_York",
+ "now": "2026-12-28T09:00",
+ "start_date": "2027-01-04",
+ "target_date": "2027-01-24",
+ "calendar_until": "2027-02-07",
+ "windows": {
+  "mon": [
+   [
+    "19:00",
+    "21:30"
+   ]
+  ],
+  "tue": [
+   [
+    "19:00",
+    "21:30"
+   ]
+  ],
+  "wed": [
+   [
+    "19:00",
+    "21:30"
+   ]
+  ],
+  "thu": [
+   [
+    "19:00",
+    "21:30"
+   ]
+  ],
+  "fri": [
+   [
+    "19:00",
+    "21:30"
+   ]
+  ],
+  "sat": [
+   [
+    "10:00",
+    "13:00"
+   ]
+  ],
+  "sun": [
+   [
+    "10:00",
+    "13:00"
+   ]
+  ]
+ },
+ "busy": [
+  {
+   "start": "2027-01-04T19:00",
+   "end": "2027-01-04T20:00"
+  },
+  {
+   "start": "2027-01-06T19:00",
+   "end": "2027-01-06T20:00"
+  },
+  {
+   "start": "2027-01-11T19:00",
+   "end": "2027-01-11T20:00"
+  },
+  {
+   "start": "2027-01-13T19:00",
+   "end": "2027-01-13T20:00"
+  },
+  {
+   "start": "2027-01-18T19:00",
+   "end": "2027-01-18T20:00"
+  },
+  {
+   "start": "2027-01-20T19:00",
+   "end": "2027-01-20T20:00"
+  },
+  {
+   "start": "2027-01-08T18:30",
+   "end": "2027-01-08T22:00"
+  },
+  {
+   "start": "2027-01-09",
+   "end": "2027-01-11"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "m1-v",
+   "title": "Module 1 videos",
+   "minutes": 100
+  },
+  {
+   "id": "m1-r",
+   "title": "Module 1 readings",
+   "minutes": 40
+  },
+  {
+   "id": "m1-p",
+   "title": "Module 1 practice",
+   "minutes": 25
+  },
+  {
+   "id": "m1-q",
+   "title": "Module 1 graded quiz",
+   "minutes": 30,
+   "splittable": false
+  },
+  {
+   "id": "m2-v",
+   "title": "Module 2 videos",
+   "minutes": 100
+  },
+  {
+   "id": "m2-r",
+   "title": "Module 2 readings",
+   "minutes": 40
+  },
+  {
+   "id": "m2-p",
+   "title": "Module 2 practice",
+   "minutes": 25
+  },
+  {
+   "id": "m2-q",
+   "title": "Module 2 graded quiz",
+   "minutes": 30,
+   "splittable": false
+  },
+  {
+   "id": "m3-v",
+   "title": "Module 3 videos",
+   "minutes": 100
+  },
+  {
+   "id": "m3-r",
+   "title": "Module 3 readings",
+   "minutes": 40
+  },
+  {
+   "id": "m3-p",
+   "title": "Module 3 practice",
+   "minutes": 25
+  },
+  {
+   "id": "m3-q",
+   "title": "Module 3 graded quiz",
+   "minutes": 30,
+   "splittable": false
+  },
+  {
+   "id": "m4-v",
+   "title": "Module 4 videos",
+   "minutes": 100
+  },
+  {
+   "id": "m4-r",
+   "title": "Module 4 readings",
+   "minutes": 40
+  },
+  {
+   "id": "m4-p",
+   "title": "Module 4 practice",
+   "minutes": 25
+  },
+  {
+   "id": "m4-q",
+   "title": "Module 4 graded quiz",
+   "minutes": 30,
+   "splittable": false
+  }
+ ]
+}

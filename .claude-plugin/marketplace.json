@@ -1,0 +1,12 @@
+{
+  "name": "dixitgurv-course-copilot",
+  "description": "The course-copilot skill for Claude.",
+  "owner": { "name": "dixitgurv" },
+  "plugins": [
+    {
+      "name": "course-copilot",
+      "source": "./",
+      "description": "Turns an online course link into a study plan fitted around your calendar, with notes, practice and progress tracking."
+    }
+  ]
+}

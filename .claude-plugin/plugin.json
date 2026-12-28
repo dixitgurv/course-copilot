@@ -1,0 +1,7 @@
+{
+  "name": "course-copilot",
+  "description": "Turns an online course link into a study plan fitted around your calendar, with notes, practice and progress tracking.",
+  "version": "1.0.0",
+  "author": { "name": "dixitgurv", "url": "https://github.com/dixitgurv" },
+  "repository": "https://github.com/dixitgurv/course-copilot"
+}
