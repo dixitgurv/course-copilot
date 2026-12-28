@@ -133,3 +133,7 @@ rm -f dist/course-copilot.zip && (cd skills && zip -rX ../dist/course-copilot.zi
 ```
 
 Found a problem? [Open an issue](https://github.com/dixitgurv/course-copilot/issues). Please leave out personal calendar details.
+
+## License
+
+[MIT](LICENSE). You can use, change and share this, as long as you keep the copyright notice.
